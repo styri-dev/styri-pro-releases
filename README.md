@@ -24,7 +24,7 @@ With registry access you don't need any of this: `docker pull ghcr.io/styri-dev/
 
 ```bash
 sha256sum -c --ignore-missing SHA256SUMS.txt
-docker load < styri-pro-v2.0.1-linux-amd64.tar.gz
+docker load < styri-pro-v3.2.0-linux-amd64.tar.gz
 ```
 
 Then run it as the [Pilot guide](https://github.com/styri-dev/styri/blob/main/docs/PILOT.md) shows.
@@ -37,7 +37,7 @@ then:
 
 ```bash
 sha256sum -c --ignore-missing SHA256SUMS.txt
-zarf package deploy zarf-package-styri-pro-amd64-v2.0.1.tar.zst --key cosign.pub \
+zarf package deploy zarf-package-styri-pro-amd64-v3.2.0.tar.zst --key cosign.pub \
   --set-variables CONFIG_FILE=styri.yaml --set-variables ADMIN_PASSWORD=... --confirm
 ```
 
